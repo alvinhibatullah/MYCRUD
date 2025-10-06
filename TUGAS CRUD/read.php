@@ -9,9 +9,9 @@ $result = mysqli_query($koneksi, "SELECT * FROM tbl_mahasiswa ORDER BY id DESC")
     <title>Tampil Data Mahasiswa</title>
 </head>
 <body>
-
 <h2>Tampil Data Mahasiswa</h2>
 <a href="create.php">Tambah Data</a><br/><br/>
+
 
 <table border="1">
     <tr>
@@ -24,6 +24,8 @@ $result = mysqli_query($koneksi, "SELECT * FROM tbl_mahasiswa ORDER BY id DESC")
         <th>Program Studi</th>
         <th>Aksi</th>
     </tr>
+
+
     <?php
     while ($user_data = mysqli_fetch_array($result)) {
         echo "<tr>";

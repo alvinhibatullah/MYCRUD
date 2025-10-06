@@ -5,7 +5,6 @@ if (!isset($_GET['id']) && !isset($_POST['Proses_Update'])) {
     header("Location: read.php");
     exit;
 }
-
 if (isset($_POST['Proses_Update'])) {
     $id_update = mysqli_real_escape_string($koneksi, $_POST['id']);
     $kelompok = mysqli_real_escape_string($koneksi, $_POST['kelompok']);
@@ -25,6 +24,7 @@ if (isset($_POST['Proses_Update'])) {
     exit;
 }
 
+
 $id = mysqli_real_escape_string($koneksi, $_GET['id']);
 $sql_select = mysqli_query($koneksi, "SELECT * FROM tbl_mahasiswa WHERE id='$id'");
 $data = mysqli_fetch_array($sql_select);
@@ -34,6 +34,8 @@ if (!$data) {
     exit;
 }
 ?>
+
+
 
 <!DOCTYPE html>
 <html>
